@@ -20,7 +20,8 @@ This project fills that gap.
 
 ![Demo placeholder](docs/demo.gif)
 
-_(Add a screenshot or demo GIF here at `docs/demo.gif`.)_
+![Uploading Screenshot 2026-07-04 210904.png…]()
+
 
 ## Local setup (under 5 minutes)
 
