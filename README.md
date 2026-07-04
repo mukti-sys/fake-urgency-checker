@@ -21,6 +21,7 @@ This project fills that gap.
 ![Demo placeholder](docs/demo.gif)
 
 <img width="948" height="467" alt="Screenshot 2026-07-04 210904" src="https://github.com/user-attachments/assets/aad5bee6-c137-4847-8084-a8fbf40b4f93" />
+<img width="1902" height="908" alt="Screenshot 2026-07-04 221037" src="https://github.com/user-attachments/assets/bf6a2a4e-63a1-48e5-b277-7b13bf62de45" />
 
 
 
