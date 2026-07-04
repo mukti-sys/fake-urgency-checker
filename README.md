@@ -20,7 +20,8 @@ This project fills that gap.
 
 ![Demo placeholder](docs/demo.gif)
 
-![Uploading Screenshot 2026-07-04 210904.png…]()
+<img width="948" height="467" alt="Screenshot 2026-07-04 210904" src="https://github.com/user-attachments/assets/aad5bee6-c137-4847-8084-a8fbf40b4f93" />
+
 
 
 ## Local setup (under 5 minutes)
